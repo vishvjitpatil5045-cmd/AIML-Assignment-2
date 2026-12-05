@@ -1,0 +1,509 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "id": "f7361e80",
+      "metadata": {
+        "id": "f7361e80"
+      },
+      "source": [
+        "# AIML - Weekly Assessment 2"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "id": "99e90e5b",
+      "metadata": {
+        "id": "99e90e5b"
+      },
+      "source": [
+        "## Q1. Demonstrate how to join a list of strings into a single sentence.\n",
+        "\n",
+        "The join() method combines all strings in a list. The string it is called on (here a space) is placed between the items."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "40a67ba9",
+      "metadata": {
+        "execution": {
+          "iopub.execute_input": "2026-12-05T16:54:50.282886Z",
+          "iopub.status.busy": "2026-12-05T16:54:50.282653Z",
+          "iopub.status.idle": "2026-12-05T16:54:50.291108Z",
+          "shell.execute_reply": "2026-12-05T16:54:50.290356Z"
+        },
+        "id": "40a67ba9",
+        "outputId": "3a177086-7652-4b8d-b526-69af9b8232e8"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Python is easy to learn.\n"
+          ]
+        }
+      ],
+      "source": [
+        "words = [\"Python\", \"is\", \"easy\", \"to\", \"learn\"]\n",
+        "sentence = \" \".join(words) + \".\"\n",
+        "print(sentence)"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "id": "842313eb",
+      "metadata": {
+        "id": "842313eb"
+      },
+      "source": [
+        "## Q2. Write a code snippet to remove duplicates from a list using a set.\n",
+        "\n",
+        "A set stores only unique values, so converting a list to a set removes duplicates. A set does not keep the original order, so sorted() is used to get an ordered list."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "d284ee8b",
+      "metadata": {
+        "execution": {
+          "iopub.execute_input": "2026-12-05T16:54:50.293405Z",
+          "iopub.status.busy": "2026-12-05T16:54:50.293216Z",
+          "iopub.status.idle": "2026-12-05T16:54:50.297101Z",
+          "shell.execute_reply": "2026-12-05T16:54:50.296229Z"
+        },
+        "id": "d284ee8b",
+        "outputId": "cfabdf9e-ab49-477f-b747-74d1ba9195ec"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Original list: [10, 20, 10, 30, 20, 40, 30]\n",
+            "Without duplicates: [10, 20, 30, 40]\n"
+          ]
+        }
+      ],
+      "source": [
+        "numbers = [10, 20, 10, 30, 20, 40, 30]\n",
+        "unique_numbers = sorted(set(numbers))\n",
+        "print(\"Original list:\", numbers)\n",
+        "print(\"Without duplicates:\", unique_numbers)"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "id": "436644bd",
+      "metadata": {
+        "id": "436644bd"
+      },
+      "source": [
+        "## Q3. How do you check if a specific key exists in a dictionary?\n",
+        "\n",
+        "Use the in keyword. It returns True if the key is present, otherwise False."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "eb3aa6b1",
+      "metadata": {
+        "execution": {
+          "iopub.execute_input": "2026-12-05T16:54:50.298974Z",
+          "iopub.status.busy": "2026-12-05T16:54:50.298824Z",
+          "iopub.status.idle": "2026-12-05T16:54:50.302448Z",
+          "shell.execute_reply": "2026-12-05T16:54:50.301384Z"
+        },
+        "id": "eb3aa6b1",
+        "outputId": "8f5e61c6-d7ef-4603-ce80-0b8ff3e1c309"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "True\n",
+            "False\n",
+            "Key found: AIML\n"
+          ]
+        }
+      ],
+      "source": [
+        "student = {\"name\": \"Amit\", \"age\": 20, \"course\": \"AIML\"}\n",
+        "print(\"name\" in student)\n",
+        "print(\"marks\" in student)\n",
+        "\n",
+        "if \"course\" in student:\n",
+        "    print(\"Key found:\", student[\"course\"])\n",
+        "else:\n",
+        "    print(\"Key not found\")"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "id": "d75e636c",
+      "metadata": {
+        "id": "d75e636c"
+      },
+      "source": [
+        "## Q4. Explain the difference between is and ==.\n",
+        "\n",
+        "== checks whether two objects have the same value. is checks whether two names refer to the same object in memory."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "b78a3994",
+      "metadata": {
+        "execution": {
+          "iopub.execute_input": "2026-12-05T16:54:50.304062Z",
+          "iopub.status.busy": "2026-12-05T16:54:50.303897Z",
+          "iopub.status.idle": "2026-12-05T16:54:50.307357Z",
+          "shell.execute_reply": "2026-12-05T16:54:50.306753Z"
+        },
+        "id": "b78a3994",
+        "outputId": "f813fb18-fb1c-4a8e-ec04-f7dba8c7f813"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "a == b: True\n",
+            "a is b: False\n",
+            "a is c: True\n"
+          ]
+        }
+      ],
+      "source": [
+        "a = [1, 2, 3]\n",
+        "b = [1, 2, 3]\n",
+        "c = a\n",
+        "print(\"a == b:\", a == b)\n",
+        "print(\"a is b:\", a is b)\n",
+        "print(\"a is c:\", a is c)"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "id": "434ea5ad",
+      "metadata": {
+        "id": "434ea5ad"
+      },
+      "source": [
+        "## Q5. Create a simple calculator using if-elif-else logic.\n",
+        "\n",
+        "The operator decides which branch runs. Division by zero and invalid operators are also handled."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "752f471b",
+      "metadata": {
+        "execution": {
+          "iopub.execute_input": "2026-12-05T16:54:50.309123Z",
+          "iopub.status.busy": "2026-12-05T16:54:50.308958Z",
+          "iopub.status.idle": "2026-12-05T16:54:50.313424Z",
+          "shell.execute_reply": "2026-12-05T16:54:50.312402Z"
+        },
+        "id": "752f471b",
+        "outputId": "9c039412-fbc9-4c5e-a242-62756fb16c45"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "20 + 5 = 25\n",
+            "20 - 5 = 15\n",
+            "20 * 5 = 100\n",
+            "20 / 5 = 4.0\n",
+            "20 % 5 = Invalid operator\n",
+            "20 / 0 = Error: cannot divide by zero\n"
+          ]
+        }
+      ],
+      "source": [
+        "def calculator(a, op, b):\n",
+        "    if op == \"+\":\n",
+        "        return a + b\n",
+        "    elif op == \"-\":\n",
+        "        return a - b\n",
+        "    elif op == \"*\":\n",
+        "        return a * b\n",
+        "    elif op == \"/\":\n",
+        "        if b == 0:\n",
+        "            return \"Error: cannot divide by zero\"\n",
+        "        return a / b\n",
+        "    else:\n",
+        "        return \"Invalid operator\"\n",
+        "\n",
+        "for op in [\"+\", \"-\", \"*\", \"/\", \"%\"]:\n",
+        "    print(\"20\", op, \"5 =\", calculator(20, op, 5))\n",
+        "print(\"20 / 0 =\", calculator(20, \"/\", 0))"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "id": "ee760762",
+      "metadata": {
+        "id": "ee760762"
+      },
+      "source": [
+        "## Q6. Write a program to find the largest number in a list without using max().\n",
+        "\n",
+        "Assume the first element is the largest, then compare it with every element and update it when a bigger one is found. The list must not be empty."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "f2c95de5",
+      "metadata": {
+        "execution": {
+          "iopub.execute_input": "2026-12-05T16:54:50.315150Z",
+          "iopub.status.busy": "2026-12-05T16:54:50.314989Z",
+          "iopub.status.idle": "2026-12-05T16:54:50.318429Z",
+          "shell.execute_reply": "2026-12-05T16:54:50.317639Z"
+        },
+        "id": "f2c95de5",
+        "outputId": "d6aee8b8-2659-4320-b464-bbe680c276e0"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Largest number: 96\n"
+          ]
+        }
+      ],
+      "source": [
+        "numbers = [25, 78, 12, 96, 43]\n",
+        "largest = numbers[0]\n",
+        "for n in numbers:\n",
+        "    if n > largest:\n",
+        "        largest = n\n",
+        "print(\"Largest number:\", largest)"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "id": "7cd72005",
+      "metadata": {
+        "id": "7cd72005"
+      },
+      "source": [
+        "## Q7. Demonstrate how to use the .strip() method on a messy input string.\n",
+        "\n",
+        "strip() removes whitespace (spaces, tabs, newlines) from the beginning and end of a string, not from the middle. It can also remove given characters."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "389194d0",
+      "metadata": {
+        "execution": {
+          "iopub.execute_input": "2026-12-05T16:54:50.320033Z",
+          "iopub.status.busy": "2026-12-05T16:54:50.319868Z",
+          "iopub.status.idle": "2026-12-05T16:54:50.322988Z",
+          "shell.execute_reply": "2026-12-05T16:54:50.322150Z"
+        },
+        "id": "389194d0",
+        "outputId": "e1b33042-05fd-436a-e963-3a4da6b11c0d"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Before: '   \\t  Hello, Python World!  \\n  '\n",
+            "After : 'Hello, Python World!'\n",
+            "Welcome\n"
+          ]
+        }
+      ],
+      "source": [
+        "messy = \"   \\t  Hello, Python World!  \\n  \"\n",
+        "print(\"Before:\", repr(messy))\n",
+        "print(\"After :\", repr(messy.strip()))\n",
+        "\n",
+        "text = \"###Welcome###\"\n",
+        "print(text.strip(\"#\"))"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "id": "ed1f9bae",
+      "metadata": {
+        "id": "ed1f9bae"
+      },
+      "source": [
+        "## Q8. How do you convert a float to an integer? What happens to the decimal?\n",
+        "\n",
+        "Use int(). The decimal part is removed (truncated toward zero), not rounded. Use round() if rounding is needed."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "772bfa5b",
+      "metadata": {
+        "execution": {
+          "iopub.execute_input": "2026-12-05T16:54:50.324389Z",
+          "iopub.status.busy": "2026-12-05T16:54:50.324253Z",
+          "iopub.status.idle": "2026-12-05T16:54:50.328019Z",
+          "shell.execute_reply": "2026-12-05T16:54:50.326929Z"
+        },
+        "id": "772bfa5b",
+        "outputId": "9093fc69-fbcc-42f2-dc8c-dd439e384646"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "9\n",
+            "-9\n",
+            "10\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(int(9.99))\n",
+        "print(int(-9.99))\n",
+        "print(round(9.99))"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "id": "fc482ca5",
+      "metadata": {
+        "id": "fc482ca5"
+      },
+      "source": [
+        "## Q9. Write a script that prints the multiplication table of a given number.\n",
+        "\n",
+        "A for loop runs from 1 to 10 and multiplies each value with the given number. Change num to print another table."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "834860cb",
+      "metadata": {
+        "execution": {
+          "iopub.execute_input": "2026-12-05T16:54:50.329453Z",
+          "iopub.status.busy": "2026-12-05T16:54:50.329292Z",
+          "iopub.status.idle": "2026-12-05T16:54:50.332874Z",
+          "shell.execute_reply": "2026-12-05T16:54:50.332205Z"
+        },
+        "id": "834860cb",
+        "outputId": "e3493298-566d-490f-9d31-49cb42ae2f45"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "7 x 1 = 7\n",
+            "7 x 2 = 14\n",
+            "7 x 3 = 21\n",
+            "7 x 4 = 28\n",
+            "7 x 5 = 35\n",
+            "7 x 6 = 42\n",
+            "7 x 7 = 49\n",
+            "7 x 8 = 56\n",
+            "7 x 9 = 63\n",
+            "7 x 10 = 70\n"
+          ]
+        }
+      ],
+      "source": [
+        "num = 7\n",
+        "for i in range(1, 11):\n",
+        "    print(f\"{num} x {i} = {num * i}\")"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "id": "faf81d42",
+      "metadata": {
+        "id": "faf81d42"
+      },
+      "source": [
+        "## Q10. Explain the use of the in keyword in Python.\n",
+        "\n",
+        "in has two uses: (1) membership testing in a string, list, tuple, set or dictionary (keys), and (2) iterating over items in a for loop. not in checks that a value is absent."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "b234aa5a",
+      "metadata": {
+        "execution": {
+          "iopub.execute_input": "2026-12-05T16:54:50.334398Z",
+          "iopub.status.busy": "2026-12-05T16:54:50.334240Z",
+          "iopub.status.idle": "2026-12-05T16:54:50.337498Z",
+          "shell.execute_reply": "2026-12-05T16:54:50.336803Z"
+        },
+        "id": "b234aa5a",
+        "outputId": "8582e2b9-9bd6-4124-bed5-a670966fb780"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "True\n",
+            "True\n",
+            "True\n",
+            "apple\n",
+            "banana\n",
+            "mango\n"
+          ]
+        }
+      ],
+      "source": [
+        "fruits = [\"apple\", \"banana\", \"mango\"]\n",
+        "print(\"mango\" in fruits)\n",
+        "print(\"grapes\" not in fruits)\n",
+        "print(\"Py\" in \"Python\")\n",
+        "\n",
+        "for fruit in fruits:\n",
+        "    print(fruit)"
+      ]
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    },
+    "language_info": {
+      "codemirror_mode": {
+        "name": "ipython",
+        "version": 3
+      },
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "nbconvert_exporter": "python",
+      "pygments_lexer": "ipython3",
+      "version": "3.13.18"
+    },
+    "colab": {
+      "provenance": []
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 5
+}
